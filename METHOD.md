@@ -13,7 +13,7 @@
 
 ## STATE OF RECORD (container 3, start)
 
-- Container 2 was reclaimed with the working tree. Its six commits (through f110776, + 4eb7beb R14-16, + the R6-R13 batch) exist ONLY in jonesiep0.zip, shipped to Nick, never confirmed landed. Route A (Nick drags it) restores; until then code is rebuild-from-history (route C), rulings/canon are restored (route B, complete).
+- Container 2 was reclaimed with the working tree. Its six commits (through f110776, + 4eb7beb R14-16, + the R6-R13 batch) exist ONLY in jonesiep0.zip, shipped to Nick, never confirmed landed. Route B (rulings/canon) complete; route C executed for benchmark/scorer/ingest/gates and the mixer spine. Per the route-C ratification, jonesiep0.zip is now OPTIONAL CROSS-CHECK, not a pending restore — if it ever lands it becomes a diff against the rebuild, and Nick's queue drops the drag-or-gone question.
 - Canon recovered via conversation-API read through Chrome (artifact-panel UI and all 8+ file endpoints remain dead; /files/{uuid}/contents and /download re-verified 404 from browser context this container).
 - NOT recovered: Editorial 1b (65,348 bytes — bytes live only in the tab session's container; PR-4 assumed palette stands). doc-page.js / support.js (design-canvas scaffolding, not needed). The six commits (see above).
 - Spelling of record: repo = nickpeets/jonsie, product = Jonesie, closet = @jonesrevival. Mismatch recorded once per R25; renaming breaks the Pages URL and buys nothing. The old jonsie brand site (storefront concept) is a DIFFERENT product — superseded, replaced on first push, preserved in git history.

@@ -43,7 +43,7 @@ def run():
                 const cells = document.querySelectorAll('.cell').length;
                 const visibleReels = boxes.filter(b => b[0] > 0 && b[1] > 20).length;
                 const banner = document.querySelector('#banner').classList.contains('on');
-                const overlayGone = document.querySelector('#empty').classList.contains('gone');
+                const emptyEl = document.querySelector('#empty'); const overlayGone = getComputedStyle(emptyEl).display === 'none' && emptyEl.offsetParent === null;
                 const footer = document.querySelector('#total') ? document.querySelector('#total').textContent : null;
                 const mem = performance.memory ? Math.round(performance.memory.usedJSHeapSize/1048576) : null;
                 return { reels: reels.length, visibleReels, boxes, cells, banner, overlayGone, footer, memMB: mem };
@@ -74,6 +74,19 @@ def run():
     bad = [p for p in SubpathHandler.requests_log if not p.startswith("/jonsie/")]
     out["subpath"] = {"requests": len(SubpathHandler.requests_log), "outside_subpath": bad}
     print(json.dumps(out, indent=1))
+    # REGRESSION LOCKS (container-2 defects #1/#2, ruled into the rebuild):
+    fails = []
+    for name, m in out.items():
+        if name == "subpath":
+            if m["outside_subpath"]: fails.append(f"LOCK-SUBPATH: requests escaped /jonsie/: {m['outside_subpath']}")
+            continue
+        if not m.get("overlayGone"): fails.append(f"LOCK-G-OVERLAY [{name}]: #empty still covering an adopted feed")
+        if m.get("visibleReels", 0) != 3: fails.append(f"LOCK-G-REELBOX [{name}]: {m.get('visibleReels')}/3 reels have a non-zero on-screen box")
+        if m.get("js_errors"): fails.append(f"LOCK-JS [{name}]: {m['js_errors'][:2]}")
+    if fails:
+        for f in fails: print("FAIL " + f)
+        raise SystemExit(1)
+    print("LOCKS: all green")
 
 if __name__ == "__main__":
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
