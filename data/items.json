@@ -1033,10 +1033,13 @@
    "listing_url": "https://poshmark.com/listing/Tach-Benita-Pink-Quilted-Flutter-Sleeve-Vest-Top-Heart-Floral-Cotton-Katha-XS-69a1233e7fc8267694979db0",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/02/26/69a1233e7fc8267694979db0/l_69a1233e243dae006a7b5b75.jpeg",
    "image_md5": "42be74c249dd0909790455b38a7be1e3",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/69a1233e7fc8267694979db0.webp",
+   "align": {
+    "anchor": 0.945,
+    "scale": 0.8912
+   },
+   "align_px": 2560000,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [
@@ -1105,10 +1108,13 @@
    "listing_url": "https://poshmark.com/listing/Current-Elliott-Denim-Updated-Slant-Pocket-Utility-Military-Jean-Jacket-Medium-68d9f077d6c0dcae477f41d3",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2025/09/28/68d9f077d6c0dcae477f41d3/l_68d9f078dbd8f0cb3a159569.jpeg",
    "image_md5": "ea994a37886060de73a64ac5adaac2bb",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/68d9f077d6c0dcae477f41d3.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 2560000,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [
@@ -1213,10 +1219,13 @@
    "listing_url": "https://poshmark.com/listing/Madewell-The-Alonzo-Coat-Camel-Tan-Alpaca-Wool-Long-Overcoat-2XL-NWT-398-699d27dee34c3054f7fbeaf9",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/02/23/699d27dee34c3054f7fbeaf9/l_699d27e12c9e44f9183d056c.jpeg",
    "image_md5": "a497ef01c3933340aedf60d88dfed60a",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/699d27dee34c3054f7fbeaf9.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 640000,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [
@@ -1248,10 +1257,13 @@
    "listing_url": "https://poshmark.com/listing/Anthropologie-Elevenses-Ivory-Black-Stripe-Jacket-Cotton-Blazer-Crochet-Cuffs-S-69cb2c529b37c712778abc10",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/03/30/69cb2c529b37c712778abc10/l_69cb2c539936d6e786a46dbc.jpeg",
    "image_md5": "2d28963df7ecf755c7f8fab3b0d11209",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/69cb2c529b37c712778abc10.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 2114116,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [
@@ -1320,10 +1332,13 @@
    "listing_url": "https://poshmark.com/listing/Madewell-Texture-Thread-Ivory-Blue-Stripe-Kimono-Jacket-Wrap-Tie-Open-M-69bf592b842dd465b1718f93",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/03/21/69bf592b842dd465b1718f93/l_69bf592c006e4303976b7837.jpeg",
    "image_md5": "f239fd4ecc62d79ba5372d15d3d6e123",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/69bf592b842dd465b1718f93.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 2560000,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [
@@ -1357,10 +1372,13 @@
    "listing_url": "https://poshmark.com/listing/J-Crew-Womens-Cotton-Blazer-Blue-White-Stripe-Jacket-Twill-4-NWT-69bcc2ea013d2a78447c434f",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/03/19/69bcc2ea013d2a78447c434f/l_69bcc2ea1986c2ad4627e914.jpeg",
    "image_md5": "c43790080866d1c992a541088478872e",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/69bcc2ea013d2a78447c434f.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 2560000,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [
@@ -1534,10 +1552,13 @@
    "listing_url": "https://poshmark.com/listing/Sezane-Aretha-Kid-Mohair-Wool-Sweater-Tan-Beige-Pullover-Knit-M-6a7aa88018ac60021ab13c8c",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/10/6a7aa88018ac60021ab13c8c/l_6a7aa881a0b9359c17f0119a.jpeg",
    "image_md5": "abf0c7a55172af31ce62110ef3ce3e0b",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7aa88018ac60021ab13c8c.webp",
+   "align": {
+    "anchor": 0.945,
+    "scale": 0.8912
+   },
+   "align_px": 2315200,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [
@@ -1600,10 +1621,13 @@
    "listing_url": "https://poshmark.com/listing/Sezane-Zebulon-Sweater-Violet-Mohair-Wool-Knit-Low-back-Twist-Front-S-NWT-6a73fe4443ca2b94aa0a697a",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/05/6a73fe4443ca2b94aa0a697a/l_6a73fe45b55223b90c280994.jpeg",
    "image_md5": "55845ce9b3fef347fc456f096d2e56ea",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a73fe4443ca2b94aa0a697a.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1827200,
+   "align_provenance": "measured",
    "source": "ingest-public-closet-bounded-P0-r33",
    "tags": {
     "palette": [

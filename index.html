@@ -59,6 +59,7 @@
 <header>
   <h1>JONESIE</h1>
   <button id="shuffle" type="button">SHUFFLE</button>
+  <button id="bestdeals" type="button" style="display:none" title="Sorts each reel by markdown; renders only when >=3 pieces carry a compare-at price (R35)">BEST DEALS</button>
   <button id="stacktoggle" type="button" title="Q8 open — split is default">SPLIT</button>
   <div class="prov" id="prov"></div>
 </header>
@@ -259,6 +260,7 @@ async function boot() {
   state.feed = feed;
   for (const slot of SLOTS) state.bySlot[slot] = feed.items.filter(i => i.slot === slot);
   $("#prov").innerHTML = `${feed.provenance}<br>read ${feed.read_on || "?"} · ${feed.count} pieces`;
+  if (feed.items.filter(i => i.price_was).length >= 3) $("#bestdeals").style.display = "";  // R35 threshold
   renderReels();
   $("#empty").classList.add("gone");                 // class toggle — defect #2 lock
   renderLook();
@@ -278,6 +280,13 @@ $("#savelook").addEventListener("click", () => {
   navigator.clipboard && navigator.clipboard.writeText(location.href);
   logEvent("look_saved", {}); $("#savelook").textContent = "LINK COPIED";
   setTimeout(() => $("#savelook").textContent = "SAVE LOOK", 1500);
+});
+$("#bestdeals").addEventListener("click", () => {     // R35: honest sort — button only renders when data exists
+  for (const slot of SLOTS) {
+    (state.bySlot[slot] || []).sort((a, b) =>
+      ((b.price_was || b.price) - b.price) - ((a.price_was || a.price) - a.price));
+  }
+  renderReels(); renderLook();
 });
 $("#stacktoggle").addEventListener("click", () => {   // Q8 open: toggle exists, split default
   state.stack = !state.stack;
