@@ -1,6 +1,6 @@
 {
  "provenance": "ingest-public-closet-bounded-P0",
- "count": 28,
+ "count": 45,
  "read_on": "2026-08-14T21:05:00Z",
  "read_method": "closet-page embedded state via Chrome (real UA); robots.txt honoured (closet + listing paths not disallowed; /api untouched); 1 closet page + 2 listing-page spot-checks; one-pass per R21, never rescheduled",
  "seller": {
@@ -1017,6 +1017,606 @@
     "never_pair_with": [
      "print_scale:large"
     ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "69a1233e7fc8267694979db0",
+   "slot": "layer",
+   "brand": "TACH",
+   "name": "Tach Benita Pink Quilted Flutter Sleeve Vest Top Heart Floral Cotton Katha XS",
+   "size": "XS",
+   "price": 73,
+   "price_was": 225,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Tach-Benita-Pink-Quilted-Flutter-Sleeve-Vest-Top-Heart-Floral-Cotton-Katha-XS-69a1233e7fc8267694979db0",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/02/26/69a1233e7fc8267694979db0/l_69a1233e243dae006a7b5b75.jpeg",
+   "image_md5": "42be74c249dd0909790455b38a7be1e3",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "pink"
+    ],
+    "silhouette": "vest",
+    "style_tags": [
+     "block print jacket",
+     "kantha vest"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6992b00162f93fab240ebdf9",
+   "slot": "layer",
+   "brand": "Big Bud Press",
+   "name": "Big Bud Press Red Plaid Sailor Jacket Cotton Canvas Jacket 4XL",
+   "size": "4X",
+   "price": 155,
+   "price_was": 200,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Big-Bud-Press-Red-Plaid-Sailor-Jacket-Cotton-Canvas-Jacket-4XL-6992b00162f93fab240ebdf9",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/02/15/6992b00162f93fab240ebdf9/l_6992b002006e43cb6d65d30b.jpeg",
+   "image_md5": "b8664b47871d70f52ca117c2db1e6820",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "red"
+    ],
+    "silhouette": "jacket",
+    "style_tags": [
+     "Red Plaid Jacket",
+     "whimsical jacket"
+    ],
+    "formality": "elevated-casual",
+    "season": "all-season",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "68d9f077d6c0dcae477f41d3",
+   "slot": "layer",
+   "brand": "Current/Elliott",
+   "name": "Current Elliott Denim Updated Slant Pocket Utility Military Jean Jacket Medium",
+   "size": "M",
+   "price": 82,
+   "price_was": 438,
+   "condition": null,
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Current-Elliott-Denim-Updated-Slant-Pocket-Utility-Military-Jean-Jacket-Medium-68d9f077d6c0dcae477f41d3",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2025/09/28/68d9f077d6c0dcae477f41d3/l_68d9f078dbd8f0cb3a159569.jpeg",
+   "image_md5": "ea994a37886060de73a64ac5adaac2bb",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "blue"
+    ],
+    "silhouette": "jacket",
+    "style_tags": [
+     "Utility jacket",
+     "military jacket"
+    ],
+    "formality": "elevated-casual",
+    "season": "all-season",
+    "print_scale": "solid",
+    "never_pair_with": [],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6950010f6c05044966d5becc",
+   "slot": "layer",
+   "brand": "Free People",
+   "name": "Free People Leopard Animal Print Faux Fur Double Breasted Coat Swing Jacket 6 S",
+   "size": "6",
+   "price": 83,
+   "price_was": 298,
+   "condition": null,
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Free-People-Leopard-Animal-Print-Faux-Fur-Double-Breasted-Coat-Swing-Jacket-6-S-6950010f6c05044966d5becc",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2025/12/27/6950010f6c05044966d5becc/l_695001103509d12e103fb2cb.jpeg",
+   "image_md5": "0cc4fabff6697391fd271009a604f298",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "cream",
+     "black"
+    ],
+    "silhouette": "coat",
+    "style_tags": [
+     "animal print coat",
+     "vintage faux fur"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a62a29dfe2504261afa4069",
+   "slot": "layer",
+   "brand": "Caroline Constas",
+   "name": "Caroline Constas Quilted Black & White Gingham Bow Jacket Cotton Check Blazer M",
+   "size": "M",
+   "price": 78,
+   "price_was": null,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Caroline-Constas-Quilted-Black-White-Gingham-Bow-Jacket-Cotton-Check-Blazer-M-6a62a29dfe2504261afa4069",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/07/23/6a62a29dfe2504261afa4069/l_6a62a29f21bd4258c25f9009.jpeg",
+   "image_md5": "2d2e84eb0c02fbda04c4880df1c8057d",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "black",
+     "white"
+    ],
+    "silhouette": "blazer",
+    "style_tags": [
+     "quilted jacket",
+     "crop blazer"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "699d27dee34c3054f7fbeaf9",
+   "slot": "layer",
+   "brand": "Madewell",
+   "name": "Madewell The Alonzo Coat Camel Tan Alpaca Wool Long Overcoat 2XL NWT $398",
+   "size": "2X",
+   "price": 225,
+   "price_was": 398,
+   "condition": "nwt",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Madewell-The-Alonzo-Coat-Camel-Tan-Alpaca-Wool-Long-Overcoat-2XL-NWT-398-699d27dee34c3054f7fbeaf9",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/02/23/699d27dee34c3054f7fbeaf9/l_699d27e12c9e44f9183d056c.jpeg",
+   "image_md5": "a497ef01c3933340aedf60d88dfed60a",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "tan",
+     "brown"
+    ],
+    "silhouette": "coat",
+    "style_tags": [
+     "Alpaca Coat",
+     "long wool coat"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "solid",
+    "never_pair_with": [],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "69cb2c529b37c712778abc10",
+   "slot": "layer",
+   "brand": "Anthropologie",
+   "name": "Anthropologie Elevenses Ivory Black Stripe Jacket Cotton Blazer Crochet Cuffs S",
+   "size": "S",
+   "price": 42,
+   "price_was": 168,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Anthropologie-Elevenses-Ivory-Black-Stripe-Jacket-Cotton-Blazer-Crochet-Cuffs-S-69cb2c529b37c712778abc10",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/03/30/69cb2c529b37c712778abc10/l_69cb2c539936d6e786a46dbc.jpeg",
+   "image_md5": "2d28963df7ecf755c7f8fab3b0d11209",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "cream",
+     "black"
+    ],
+    "silhouette": "blazer",
+    "style_tags": [
+     "lightweight blazer",
+     "cottagecore"
+    ],
+    "formality": "elevated-casual",
+    "season": "all-season",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "69bf7438a5bb343fa8569240",
+   "slot": "layer",
+   "brand": "Bamboo Traders",
+   "name": "Anthropologie Bamboo Traders Smocked White Navy Blazer Jacket Cotton Large L",
+   "size": "L",
+   "price": 44,
+   "price_was": 138,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Anthropologie-Bamboo-Traders-Smocked-White-Navy-Blazer-Jacket-Cotton-Large-L-69bf7438a5bb343fa8569240",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/03/21/69bf7438a5bb343fa8569240/l_69bf74392fa054f1d20f72f8.jpeg",
+   "image_md5": "7ea9602ea81131fba3f36732713f3c9b",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "white",
+     "blue"
+    ],
+    "silhouette": "blazer",
+    "style_tags": [
+     "whimsical blazer",
+     "cotton jacket"
+    ],
+    "formality": "elevated-casual",
+    "season": "all-season",
+    "print_scale": "solid",
+    "never_pair_with": [],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "69bf592b842dd465b1718f93",
+   "slot": "layer",
+   "brand": "Madewell",
+   "name": "Madewell Texture & Thread Ivory Blue Stripe Kimono Jacket Wrap Tie Open M",
+   "size": "M",
+   "price": 58,
+   "price_was": 168,
+   "condition": "ug",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Madewell-Texture-Thread-Ivory-Blue-Stripe-Kimono-Jacket-Wrap-Tie-Open-M-69bf592b842dd465b1718f93",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/03/21/69bf592b842dd465b1718f93/l_69bf592c006e4303976b7837.jpeg",
+   "image_md5": "f239fd4ecc62d79ba5372d15d3d6e123",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "white",
+     "blue"
+    ],
+    "silhouette": "kimono",
+    "style_tags": [
+     "wrap blazer",
+     "kimono jacket"
+    ],
+    "formality": "elevated-casual",
+    "season": "all-season",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "69bcc2ea013d2a78447c434f",
+   "slot": "layer",
+   "brand": "J Crew",
+   "name": "J Crew Womens Cotton Blazer Blue & White Stripe Jacket Twill 4 NWT",
+   "size": "4",
+   "price": 64,
+   "price_was": 158,
+   "condition": "nwt",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/J-Crew-Womens-Cotton-Blazer-Blue-White-Stripe-Jacket-Twill-4-NWT-69bcc2ea013d2a78447c434f",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/03/19/69bcc2ea013d2a78447c434f/l_69bcc2ea1986c2ad4627e914.jpeg",
+   "image_md5": "c43790080866d1c992a541088478872e",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "blue",
+     "white"
+    ],
+    "silhouette": "blazer",
+    "style_tags": [
+     "spring summer blazer",
+     "cotton jacket"
+    ],
+    "formality": "elevated-casual",
+    "season": "all-season",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a7aaada8f9d3e65a2eb7723",
+   "slot": "layer",
+   "brand": "Filson",
+   "name": "Filson Mens Vintage Flannel Work Shirt Blue Red Plaid Button Down Sold out XL",
+   "size": "XL",
+   "price": 115,
+   "price_was": null,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Filson-Mens-Vintage-Flannel-Work-Shirt-Blue-Red-Plaid-Button-Down-Sold-out-XL-6a7aaada8f9d3e65a2eb7723",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/10/6a7aaada8f9d3e65a2eb7723/l_6a7aaadb56502b938a74c280.jpeg",
+   "image_md5": "f889631b3792114e6e22fa21241c6f19",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "blue",
+     "gold"
+    ],
+    "silhouette": "overshirt",
+    "style_tags": [
+     "Filson work shirt",
+     "Flannel shirt"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a7aae3800a65a16aa508e3e",
+   "slot": "layer",
+   "brand": "Taylor Stitch",
+   "name": "Taylor Stitch Crater Shirt Blue Green Flannel Heavyweight Plaid Button Down 42 L",
+   "size": "L",
+   "price": 78,
+   "price_was": null,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Taylor-Stitch-Crater-Shirt-Blue-Green-Flannel-Heavyweight-Plaid-Button-Down-42-L-6a7aae3800a65a16aa508e3e",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/10/6a7aae3800a65a16aa508e3e/l_6a7aae39ab650bd2f4659710.jpeg",
+   "image_md5": "482de8a2adf1bd2872e9e4a8d61c8f25",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "blue",
+     "green"
+    ],
+    "silhouette": "overshirt",
+    "style_tags": [
+     "Heavyweight flannel"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "large",
+    "never_pair_with": [
+     "print_scale:large"
+    ],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a7d431b3559d5307e7daab2",
+   "slot": "top",
+   "brand": "Sezane",
+   "name": "Sezane Aleyna Ivory Jumper Cream Cotton Alpaca Crochet Ruffle Sweater XS",
+   "size": "XS",
+   "price": 128,
+   "price_was": null,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Sezane-Aleyna-Ivory-Jumper-Cream-Cotton-Alpaca-Crochet-Ruffle-Sweater-XS-6a7d431b3559d5307e7daab2",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/12/6a7d431b3559d5307e7daab2/l_6a7d431c32f9347678af2f2c.jpeg",
+   "image_md5": "cc5cef3422529fc8a3afe83d6deffd9a",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "cream"
+    ],
+    "silhouette": "sweater",
+    "style_tags": [
+     "crochet sweater"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "solid",
+    "never_pair_with": [],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a7d417162095265705d62ff",
+   "slot": "top",
+   "brand": "Isabel Marant",
+   "name": "Isabel Marant Pink Emma Jumper Alpaca Wool Sweater Crewneck Pullover Knit 42 10",
+   "size": "M/L",
+   "price": 130,
+   "price_was": null,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Isabel-Marant-Pink-Emma-Jumper-Alpaca-Wool-Sweater-Crewneck-Pullover-Knit-42-10-6a7d417162095265705d62ff",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/12/6a7d417162095265705d62ff/l_6a7d417313a647a3062d5635.jpeg",
+   "image_md5": "2adcb40a9583b4db163ec5b792e8420a",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "pink",
+     "red"
+    ],
+    "silhouette": "sweater",
+    "style_tags": [
+     "alpaca sweater"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "solid",
+    "never_pair_with": [],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a7aa88018ac60021ab13c8c",
+   "slot": "top",
+   "brand": "Sezane",
+   "name": "Sezane Aretha Kid Mohair Wool Sweater Tan Beige Pullover Knit M",
+   "size": "M",
+   "price": 138,
+   "price_was": null,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Sezane-Aretha-Kid-Mohair-Wool-Sweater-Tan-Beige-Pullover-Knit-M-6a7aa88018ac60021ab13c8c",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/10/6a7aa88018ac60021ab13c8c/l_6a7aa881a0b9359c17f0119a.jpeg",
+   "image_md5": "abf0c7a55172af31ce62110ef3ce3e0b",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "tan"
+    ],
+    "silhouette": "sweater",
+    "style_tags": [
+     "wool sweater"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "solid",
+    "never_pair_with": [],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a7401ff105c5873e6fe205c",
+   "slot": "top",
+   "brand": "Veronica Beard",
+   "name": "Veronica Beard Alpaca Wool Mock Green Neck Ruffle Sweater Pointelle Knit M",
+   "size": "M",
+   "price": 120,
+   "price_was": null,
+   "condition": "uln",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Veronica-Beard-Alpaca-Wool-Mock-Green-Neck-Ruffle-Sweater-Pointelle-Knit-M-6a7401ff105c5873e6fe205c",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/05/6a7401ff105c5873e6fe205c/l_6a7406894fcf262a06ff203c.jpg",
+   "image_md5": "98ded2cd1e066f116978a2b7c556cdac",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "green"
+    ],
+    "silhouette": "sweater",
+    "style_tags": [
+     "Alpaca sweater"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "solid",
+    "never_pair_with": [],
+    "provenance": "assumed-agent-tagged"
+   }
+  },
+  {
+   "poshmark_id": "6a73fe4443ca2b94aa0a697a",
+   "slot": "top",
+   "brand": "Sezane",
+   "name": "Sezane Zebulon Sweater Violet Mohair Wool Knit Low back Twist Front S NWT",
+   "size": "S",
+   "price": 155,
+   "price_was": null,
+   "condition": "nwt",
+   "status": "live",
+   "listing_url": "https://poshmark.com/listing/Sezane-Zebulon-Sweater-Violet-Mohair-Wool-Knit-Low-back-Twist-Front-S-NWT-6a73fe4443ca2b94aa0a697a",
+   "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/05/6a73fe4443ca2b94aa0a697a/l_6a73fe45b55223b90c280994.jpeg",
+   "image_md5": "55845ce9b3fef347fc456f096d2e56ea",
+   "image_cutout": null,
+   "align": null,
+   "align_px": null,
+   "align_provenance": null,
+   "source": "ingest-public-closet-bounded-P0-r33",
+   "tags": {
+    "palette": [
+     "purple"
+    ],
+    "silhouette": "sweater",
+    "style_tags": [
+     "fuzzy sweater"
+    ],
+    "formality": "elevated-casual",
+    "season": "winter",
+    "print_scale": "solid",
+    "never_pair_with": [],
     "provenance": "assumed-agent-tagged"
    }
   }
