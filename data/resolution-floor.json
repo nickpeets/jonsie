@@ -1,0 +1,5 @@
+{
+  "floor_px": null,
+  "provenance": null,
+  "note": "UNSET on purpose per R14/PR-1. While null, any gate reading this REPORTS UNJUDGEABLE for measured align (R19). A proposal requires the resolution sweep on real photos, posted with the data (PR-1)."
+}
