@@ -16,7 +16,7 @@
   "two_piece_set_other": 1,
   "crew_pullover_sweaters_held_as_spare_tops_R21_cap": 5
  },
- "note": "align/align_px/align_provenance null pending cutouts (R14/R19). image_cutout null pending photo-byte transport (see METHOD TRANSPORT). image_md5 is Poshmark's own cover md5 \u2014 the checksum for any future byte transfer.",
+ "note": "P0 cutout set: 18 pipeline-cut, human-eyeballed per PR-5 (2 eyeball-rejects dropped from set, 8 scorer-rejects). Items without image_cutout stay in the feed (one-of-one, data intact) but do not enter P0 reels.",
  "items": [
   {
    "poshmark_id": "6a7e9295b75e9f6ff4641f6a",
@@ -31,10 +31,13 @@
    "listing_url": "https://poshmark.com/listing/Mother-Jeans-Lil-Hustler-Ankle-High-Rise-Flare-Heirloom-26-petite-6a7e9295b75e9f6ff4641f6a",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/13/6a7e9295b75e9f6ff4641f6a/l_6a7e966e946da24bd1b3e67d.jpg",
    "image_md5": "ff67e2104d18b0ddf6a5a897e45e0895",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7e9295b75e9f6ff4641f6a.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1400150,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue"
@@ -96,10 +99,13 @@
    "listing_url": "https://poshmark.com/listing/Mother-Jeans-The-Tomcat-Ankle-High-Rise-On-the-Fly-Black-Denim-27-6a7d474aa255406caa9c9b47",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/12/6a7d474aa255406caa9c9b47/l_6a7d48155551aaefb58fd60b.jpg",
    "image_md5": "c8295ba84418fe508d4aafd3a8ea3b8c",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7d474aa255406caa9c9b47.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1401175,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "black",
@@ -131,10 +137,13 @@
    "listing_url": "https://poshmark.com/listing/Mother-Jeans-The-Insider-Ankle-Straight-Leg-Mid-Rise-Sacred-26-6a7d4449014ea3df0e45ab53",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/12/6a7d4449014ea3df0e45ab53/l_6a7d45ae4fcf26a1446e514b.jpg",
    "image_md5": "c68c071f4d6860d829a296ee43220b4f",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7d4449014ea3df0e45ab53.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1398784,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue"
@@ -196,10 +205,13 @@
    "listing_url": "https://poshmark.com/listing/MOTHER-x-La-Double-J-Turn-Up-Maven-Sneak-Jeans-Wide-Leg-Middle-Child-32-NWT-6a4fe02da6e3e957d5f152ce",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/07/09/6a4fe02da6e3e957d5f152ce/l_6a4fe0aa5919e03bf6619339.jpg",
    "image_md5": "793902a08453a2d41db71ec452dc988e",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a4fe02da6e3e957d5f152ce.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1401175,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue"
@@ -229,10 +241,13 @@
    "listing_url": "https://poshmark.com/listing/Mother-Jeans-The-Newbie-Ankle-Mid-Rise-Straight-100-Cotton-Wipeout-26-6a7aa95f9d7e089e9f511f93",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/10/6a7aa95f9d7e089e9f511f93/l_6a7ab03c8925d3512dcda471.jpg",
    "image_md5": "023729421f8a418322cb02129aeecb2f",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7aa95f9d7e089e9f511f93.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1401175,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue"
@@ -262,10 +277,13 @@
    "listing_url": "https://poshmark.com/listing/Mother-Jeans-High-Rise-Rider-Ankle-Denim-Straight-Salt-of-the-Earth-29-6a769f3cf61f818baa31066d",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/07/6a769f3cf61f818baa31066d/l_6a769fae8091ef7a598aa4ea.jpg",
    "image_md5": "8ba0af8f4cd0af7259e13e0f1375dbb7",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a769f3cf61f818baa31066d.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1398784,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue"
@@ -328,10 +346,13 @@
    "listing_url": "https://poshmark.com/listing/J-Crew-Everyday-Wide-Leg-Ankle-High-Rise-Jeans-100-Cotton-30-NWT-6a77f4e234fc5faf1a0ffc30",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/08/6a77f4e234fc5faf1a0ffc30/l_6a77f551e625d29a3d306c98.jpg",
    "image_md5": "abcfc119380052cd015bb5b7214b8ae2",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a77f4e234fc5faf1a0ffc30.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1401175,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue"
@@ -393,10 +414,13 @@
    "listing_url": "https://poshmark.com/listing/Quince-Ivory-100-Cashmere-Boyfriend-Cardigan-Oversized-Sweater-S-NWT-6a7bf536f314c25fce965133",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/11/6a7bf536f314c25fce965133/l_6a7bfae2ab650b031f53604d.jpg",
    "image_md5": "aa922faf706f4611c8e2cefcdfcae2f7",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7bf536f314c25fce965133.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1400150,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "cream"
@@ -492,10 +516,13 @@
    "listing_url": "https://poshmark.com/listing/Madewell-x-The-New-Denim-Project-Patchwork-Cocoon-Coat-Quilted-Jacket-L-NWT-6a6ec7ec3481f3841242cca6",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/01/6a6ec7ec3481f3841242cca6/l_6a6ec7edc71ba180401ccbce.jpeg",
    "image_md5": "c86916c294017542d5e83c2072711055",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a6ec7ec3481f3841242cca6.webp",
+   "align": {
+    "anchor": 0.885,
+    "scale": 0.7712
+   },
+   "align_px": 2240000,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "white",
@@ -564,10 +591,13 @@
    "listing_url": "https://poshmark.com/listing/Matta-Stripe-Ruffle-Top-Boho-Cotton-Popover-Pleated-Blouse-L-6a7bf38f37ab173b7d4a375d",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/11/6a7bf38f37ab173b7d4a375d/l_6a7bf390c6a0b385a8768722.jpeg",
    "image_md5": "024efc0082aa5a9dd4832cf204934f70",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7bf38f37ab173b7d4a375d.webp",
+   "align": {
+    "anchor": 0.9413,
+    "scale": 0.8825
+   },
+   "align_px": 2114116,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "white",
@@ -599,10 +629,13 @@
    "listing_url": "https://poshmark.com/listing/Cara-Cara-Charleston-Square-Neck-Blouse-Turtledove-Botanical-Floral-Top-S-6a7aac850b34bbe6b581e8bb",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/10/6a7aac850b34bbe6b581e8bb/l_6a7aac86a1bf204ce9405812.jpeg",
    "image_md5": "934d65919836d67638f5abfa9c32937a",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7aac850b34bbe6b581e8bb.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1707200,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "cream"
@@ -668,10 +701,13 @@
    "listing_url": "https://poshmark.com/listing/Apiece-Apart-Navy-Pink-Floral-Silk-Blouse-Pleated-Flowy-Top-4-Small-6a7bede2f086ede824b50bfa",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/11/6a7bede2f086ede824b50bfa/l_6a7bede3c9ddec08ec2eee44.jpeg",
    "image_md5": "01f8845b34b75f84dfd6b8350ba0f651",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7bede2f086ede824b50bfa.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1574400,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue",
@@ -701,10 +737,13 @@
    "listing_url": "https://poshmark.com/listing/Xirena-Pink-Mauve-Cotton-Silk-Popover-Blouse-Vneck-Block-Print-Boho-Top-XS-6a7949cb37ab179d5b432d05",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/09/6a7949cb37ab179d5b432d05/l_6a7949cc13a64716986383cb.jpeg",
    "image_md5": "08e3761b3afabc0ab40c8f8dd8493a6d",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a7949cb37ab179d5b432d05.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1848000,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "pink",
@@ -736,10 +775,13 @@
    "listing_url": "https://poshmark.com/listing/Ace-Jig-Red-Plaid-Top-Smocked-Check-Blouse-Cotton-Boho-Off-the-Shoulder-S-6a79487843ca2b206c73a253",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/09/6a79487843ca2b206c73a253/l_6a79487ade48839c325190e4.jpeg",
    "image_md5": "4a4041c97a871455f38b31427ab23911",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a79487843ca2b206c73a253.webp",
+   "align": {
+    "anchor": 0.8775,
+    "scale": 0.755
+   },
+   "align_px": 2116800,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "red",
@@ -772,10 +814,13 @@
    "listing_url": "https://poshmark.com/listing/The-Great-Garland-Top-Blue-Smocked-Embroidered-Floral-Blouse-Boho-Oversized-XS-6a77fabc78e01d34cf5c4783",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/08/6a77fabc78e01d34cf5c4783/l_6a77fabd7aaa64b43d217f31.jpeg",
    "image_md5": "d916d814fbb2066894c348ebba22ad59",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a77fabc78e01d34cf5c4783.webp",
+   "align": {
+    "anchor": 0.8462,
+    "scale": 0.6937
+   },
+   "align_px": 1960000,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue",
@@ -842,10 +887,13 @@
    "listing_url": "https://poshmark.com/listing/Cleobella-White-Tawny-Blouse-Block-Print-Boho-Tassel-Top-Popover-Cotton-M-6a72bf2d8f9d3e4a66c70c42",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/04/6a72bf2d8f9d3e4a66c70c42/l_6a72bf2eb09b7cb29a053ebe.jpeg",
    "image_md5": "22f19950c85103dbd1475ac419cd035e",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a72bf2d8f9d3e4a66c70c42.webp",
+   "align": {
+    "anchor": 0.9413,
+    "scale": 0.8825
+   },
+   "align_px": 1929600,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "white"
@@ -877,10 +925,13 @@
    "listing_url": "https://poshmark.com/listing/Natalie-Martin-Vanilla-Mave-Floral-Top-Boho-Blouse-Tassel-Vneck-Popover-S-6a769396cf800587c5aece1c",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/07/6a769396cf800587c5aece1c/l_6a769827441b193240987fdf.jpg",
    "image_md5": "faf1f9dcbec8092fe117d41d6a831a35",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a769396cf800587c5aece1c.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1401175,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "cream",
@@ -912,10 +963,13 @@
    "listing_url": "https://poshmark.com/listing/Rentrayage-Black-Navy-Sweatshirt-Short-Sleeve-Ruffle-Oversized-XS-NWT-6a6ec5c0848748cda4f08dbe",
    "image_original": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/01/6a6ec5c0848748cda4f08dbe/l_6a6ec5c1bedd34b309c24967.jpeg",
    "image_md5": "d67e15dd2ef9d86dc5f8c4a9ae8e2d40",
-   "image_cutout": null,
-   "align": null,
-   "align_px": null,
-   "align_provenance": null,
+   "image_cutout": "data/cutouts/6a6ec5c0848748cda4f08dbe.webp",
+   "align": {
+    "anchor": 0.95,
+    "scale": 0.9
+   },
+   "align_px": 1920000,
+   "align_provenance": "measured",
    "tags": {
     "palette": [
      "blue",

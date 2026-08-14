@@ -103,8 +103,13 @@ async function loadFeed() {
   if (!feed) return null;
   if (/fixture/i.test(feed.provenance)) {
     const b = $("#banner"); b.textContent = "FIXTURE DATA — " + feed.provenance + " — NOT THE CLOSET"; b.classList.add("on");
-  } else if (!feed.items.some(i => i.image_cutout)) {
-    const b = $("#banner"); b.textContent = "REAL LISTINGS, CUTOUTS PENDING — geometry unmeasured (R14)"; b.classList.add("on");
+  } else {
+    // P0 reels carry only cutout-bearing pieces; uncut items stay in the data, out of the reels
+    const uncut = feed.items.filter(i => !i.image_cutout).length;
+    feed.items = feed.items.filter(i => i.image_cutout);
+    if (!feed.items.length) {
+      const b = $("#banner"); b.textContent = "REAL LISTINGS, CUTOUTS PENDING — geometry unmeasured (R14)"; b.classList.add("on");
+    }
   }
   return feed;
 }
