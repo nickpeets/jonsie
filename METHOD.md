@@ -23,7 +23,9 @@
 
 See canon/RULINGS_OF_RECORD.md (R6, R9, R10/R16, R14, R15, R17, R18, R19, R21, R22, R23, R24, R25, PR-1..PR-6 — condensed restatements; tab history wins on disagreement).
 
-Open questions of record: Q4 (visitor looks public?) — least-committal hash-URL answer stands. Q8 (split vs stack) — both built in container 2, stack off by default, awaiting ruling. Editorial 1b application (PR-4) — awaiting file. Bundle Discount toggle — awaiting Nick/Rachel.
+Open questions of record: Q4 (visitor looks public?) — least-committal hash-URL answer stands. Q8 (split vs stack) — both built in container 2, stack off by default, awaiting ruling. Editorial 1b application (PR-4) — awaiting file. Bundle Discount toggle — awaiting Nick/Rachel. P1 DRESS DECISION (R30): dresses measured at 23% of the most-recent closet page (11/48, 2026-08-14) — the brief's "large share" is now a number; collapse-two-reels vs dress+shoes mode must be argued from it.
+
+Ratifications of record: R27 — third reel = LAYER ratified on real numbers (0 shoes / 48 recent, 10 layer candidates); R10's provisional flag is OFF. R28 — Best Deals removed from P0 UI (price_was empty seller-wide; a sort with no data is a lie in a dropdown); field stays in schema. R29 — men's flannels out, 5 pullovers held as cutout-QA replacements.
 
 ## CORRECTIONS OF RECORD (carried from container 2, must not be lost)
 

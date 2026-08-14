@@ -27,6 +27,16 @@ R24 — CODESPACE ELIMINATED. Push over HTTPS from the container using a fine-gr
 
 R25 — REPO EXISTS. Target nickpeets/jonsie (no 'e'), public, ~2 commits, holds SUPERSEDED brand site (README.md + index.html), Pages already deployed once. Path A: take over on first push — normal commit that deletes/replaces, NOT force-push. New README names the product (Jonesie mixer), links METHOD, notes prior brand-site history. After first push VERIFY which branch/path Pages actually serves (read the deployed URL itself) and confirm subpath behaviour at nickpeets.github.io/jonsie/. Record the jonsie/Jonesie spelling mismatch in METHOD once, then stop caring.
 
+R26 — BYTES COME THROUGH NICK. Tab CDN test: option A dead (tab egress 403 x-deny-reason: host_not_allowed for the Poshmark CDN; github 200). Primary route: agent posts a copy-paste-runnable curl block; Nick fetches the 28 bare + 28 s_ files (~4MB) on his own machine, zips, drags photos.zip into the AGENT panel; agent md5-verifies every file against Poshmark's published cover hashes; any mismatch = re-request that file only. Option C (degraded in-context transfer) REFUSED unless Nick's route fails twice.
+
+R27 — R10 RATIFIED: third reel = LAYER, no longer provisional. Evidence: 0 shoes / 48 most recent listings; 10 layer candidates. Provisional flag off.
+
+R28 — BEST DEALS DIES AS A P0 FEATURE. price_was empty seller-wide (original_price_amount 0.0 on all 48). Remove the sort from P0 mixer UI; keep price_was in schema (P1 CSV may populate). Product fact of record: this seller does not set compare-at prices.
+
+R29 — TWO MEN'S FLANNELS EXCLUDED (dept mismatch + slot ambiguity; 28 clears the bar). The 5 spare crew pullovers are held as replacements if any of the 28 fails cutout QA — that is their job.
+
+R30 — DRESS FACT ESCALATED: 23% of most-recent page measured. P0 exclusion stands (R9); P1 dress decision written into METHOD open questions with the number attached.
+
 ## PRE-RULINGS (R23 relay, standing)
 
 PR-1 — floor_px: propose a floor WITH the resolution-sweep data in the same post. Clean knee → knee + 25% margin, proceed, mark floor-provisional-agent-set; tab ratifies or adjusts. No clean knee → hold and say so.
