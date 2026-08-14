@@ -232,12 +232,20 @@ function openAll() {
     : `Opened all ${opened}.`;                       // report what the popup blocker ate — never pretend
 }
 
+function tasteOK(picks) {                            // random-with-taste: light hard rules, no ML
+  const larges = picks.filter(p => p && p.tags && p.tags.print_scale === "large").length;
+  return larges <= 1;                                // proposed rule (assumed-agent-tagged): one large print per look
+}
 function shuffle() {
-  for (const slot of SLOTS) {
-    const items = state.bySlot[slot] || []; if (!items.length) continue;
-    const pick = items[Math.floor(Math.random() * items.length)];
-    scrollToItem(slot, pick.poshmark_id);
+  let picks = [];
+  for (let attempt = 0; attempt < 6; attempt++) {    // re-roll, never filter items out of the closet
+    picks = SLOTS.map(slot => {
+      const items = state.bySlot[slot] || [];
+      return items.length ? items[Math.floor(Math.random() * items.length)] : null;
+    });
+    if (tasteOK(picks)) break;
   }
+  picks.forEach((p, i) => { if (p) scrollToItem(SLOTS[i], p.poshmark_id); });
 }
 
 async function boot() {
@@ -249,7 +257,13 @@ async function boot() {
   renderReels();
   $("#empty").classList.add("gone");                 // class toggle — defect #2 lock
   renderLook();
-  applyHash();
+  if (location.hash.length > 1) applyHash();
+  else requestAnimationFrame(() => {                 // initial-centering polish: first item centred, not left-parked
+    for (const slot of SLOTS) {
+      const first = (state.bySlot[slot] || [])[0];
+      if (first) scrollToItem(slot, first.poshmark_id);
+    }
+  });
 }
 $("#bundle").addEventListener("click", openPanel);
 $("#closepanel").addEventListener("click", () => $("#panel").classList.remove("on"));
