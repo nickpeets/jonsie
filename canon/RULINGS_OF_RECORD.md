@@ -37,6 +37,16 @@ R29 — TWO MEN'S FLANNELS EXCLUDED (dept mismatch + slot ambiguity; 28 clears t
 
 R30 — DRESS FACT ESCALATED: 23% of most-recent page measured. P0 exclusion stands (R9); P1 dress decision written into METHOD open questions with the number attached.
 
+R31 — FLOOR_PX RATIFIED at 416,875, caveat and all. Provenance floor-ratified-R31. Revisits if a future batch shows strays surviving above it.
+
+R32 — SHIP AT 18. The loop's proof is the flick and the click-out, not catalogue depth. P0 does not wait on depth.
+
+R33 — SECOND BOUNDED FETCH SANCTIONED (the new ruling R21 requires). Scope: photos for the 5 spare pullovers already in hand as metadata; metadata+photos for LAYER candidates specifically, up to 10 more items; same R21 terms; provenance ingest-public-closet-bounded-P0-r33. Flannels may enter as LAYERS (overshirt = layer by definition; R29's ambiguity dissolves in the layer slot) if photos cut clean. Enrichment, not a gate — runs parallel to ship.
+
+R34 — UNCUT PIECES STAY IN DATA, OUT OF REELS. The feed is the record of the closet, not the record of what cut clean. Do not reverse.
+
+METHOD promotion of record: a foreign object ATTACHED to the mask is invisible to every stray signal by construction; only the eyeball catches it. PR-5's human pass is load-bearing, permanently — no automation proposal removes it without a new ruling citing this defect.
+
 ## PRE-RULINGS (R23 relay, standing)
 
 PR-1 — floor_px: propose a floor WITH the resolution-sweep data in the same post. Clean knee → knee + 25% margin, proceed, mark floor-provisional-agent-set; tab ratifies or adjusts. No clean knee → hold and say so.

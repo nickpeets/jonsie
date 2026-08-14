@@ -3,6 +3,8 @@
 
 ## THE TAB CONTRACT (head of METHOD, per standing orders)
 
+8. POST-AND-VERIFY (added by tab ruling after a suspected transport gap): a tab post is complete only when the agent has re-read the tab's rendered transcript and SEEN its own message in it. Composing is not posting; clicking send is not posting. NOTE OF RECORD on the incident that created this rule: transcript verification showed the suspected silent outage was NOT real — every agent post through the cutouts milestone is present in the tab's transcript, and the likely observation behind "agent hasn't been pressing send" is claude.ai's queued-message UI state ("N messages queued. Will send after the current response"), which renders composed messages as pending while the tab's model streams. The rule is adopted anyway: cheap, and it is the rendering-of-state discipline applied to sends.
+
 1. Never more than three minutes silent; announce long calls BEFORE starting, with an estimate.
 2. After every post, READ THE TAB before continuing. The tab is the authority.
 3. Post before a sequence, not only after.

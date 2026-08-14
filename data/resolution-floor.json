@@ -1,6 +1,7 @@
 {
  "floor_px": 416875,
- "provenance": "floor-provisional-agent-set",
+ "provenance": "floor-ratified-R31",
  "derivation": "PR-1 sweep on 28 real photos, native + 800/650/500/400/320 width + CDN s_: mean |align.scale drift| vs native was <=0.0014 down to 500px width, then 0.0089 at 400 and 0.0100 at 320 \u2014 clean knee at 500px width ~= 333,500 px (3:4). Floor = knee + 25% = 416,875 px. CAVEAT stated plainly: the stray-HIDING mode (R14 hanger) was under-sampled \u2014 only 1/28 items had strays at native, and no tested downscale hid them; this knee is measured on geometry drift.",
- "measured_on": "2026-08-14"
+ "measured_on": "2026-08-14",
+ "revisit": "R31: floor revisits if a future batch shows strays surviving above it"
 }
