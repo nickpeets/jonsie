@@ -58,7 +58,9 @@ data/resolution-floor.json: floor_px (null until PR-1 sweep proposes; G13 report
 - Tab ↔ agent: agent reads the tab and posts into it via Chrome (R23). Newline in the composer SENDS — multi-paragraph posts go as deliberate message sequences or with shift+Return.
 - Tab history bulk-read: conversation API from browser context (authenticated), rendered to a scratch tab, read via page text. The artifact panel and file-download endpoints are dead (8+ routes, re-verified this container).
 - File bytes tab→agent: NO ROUTE EXISTS. Text paste only (R17).
-- Web content agent-side: container network is restricted to registries + github; page fetching happens through Chrome or the WebFetch tool only. Bulk binary (photo bytes) browser→container: no route at megabyte scale — flagged to the tab with numbers when it bites.
+- Web content agent-side: container network is restricted to registries + github; page fetching happens through Chrome or the WebFetch tool only.
+- PHOTO BYTES, measured 2026-08-14: browser CAN read CDN bytes (same-origin fetch trick: navigate a scratch tab onto the CDN origin, fetch relative path — CORS blocks cross-origin reads from other origins). But browser→container transfer passes through the agent's own generation, which is (a) expensive — l_ 1000x1333 = 169,284 bytes = 225,712 b64 chars ≈ 60K tokens per photo — and (b) CORRUPTION-PRONE: first pilot re-emit of a 19,204-char b64 string lost 5,240 chars and produced a broken JPEG. "Never hand-compose a payload" is now a measured rule, not advice. Screenshot save-to-disk saves outside this container (verified: no file lands). VERDICT: no reliable route for photo bytes at benchmark scale from this side. Options escalated to the tab.
+- CDN variant map (cover of item 1): s_ 285x380/14,403B · m_ 550x733/68,881B · l_ 1000x1333/169,284B · BARE (no prefix) 1025x1366/146,494B — highest resolution offered is the bare URL, not l_ (R14-material). Poshmark publishes per-cover md5 (cover_shot.md5_hash) — checksum for any future transfer is already in items.json.
 
 ## KNOWN GAPS
 
