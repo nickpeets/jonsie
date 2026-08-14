@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonesie — mix &amp; match @jonesrevival</title>
+<!-- Container-3 route-C rebuild, smallest spine per R26 work order:
+     reels + feed consumption + R6 hand-off panel. Palette: ASSUMED (PR-4).
+     Reels: TOP / BOTTOM / LAYER (R27 ratified; no shoes in P0 feed).
+     No Best Deals sort (R28). Look = URL hash, no storage (Q4 stance).
+     SPLIT default; STACK behind toggle (Q8 open). -->
+<style>
+  /* ASSUMED palette — brand-site derivation, Editorial 1b not yet applied (PR-4) */
+  :root { --bg:#f6f4ef; --ink:#1e1d1a; --accent:#8a6d4e; --line:#d8d2c4; --sold:#a33; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--ink); font: 15px/1.4 Georgia, serif; height: 100dvh; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; gap: .6em; padding: .5em .8em; border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 1.05em; letter-spacing: .14em; }
+  header .prov { font-size: .68em; color: #756; margin-left: auto; text-align: right; }
+  header button { font-size: .7em; letter-spacing: .08em; background: none; border: 1px solid var(--line); padding: .3em .6em; cursor: pointer; }
+  #banner { display: none; background: #b5893a; color: #fff; text-align: center; font-size: .72em; padding: .25em; }
+  #banner.on { display: block; }
+  #stage { position: relative; flex: 1; display: flex; flex-direction: column; min-height: 0; }
+  /* container-2 defect #1: rules are NOT grid children — reels own the rows */
+  #reels { flex: 1; display: grid; grid-template-rows: repeat(3, 1fr); min-height: 0; }
+  .reel { position: relative; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; align-items: center; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+  .reel::before, .reel::after { content: ""; flex: 0 0 50%; }
+  .cell { flex: 0 0 clamp(110px, 34vw, 180px); scroll-snap-align: center; text-align: center; padding: 2px 6px; position: relative; }
+  .cell img, .cell svg { max-height: 100%; width: auto; max-width: 100%; display: block; margin: 0 auto; }
+  .cell .ph { height: 100%; }
+  .cell.sold { filter: grayscale(1); opacity: .55; }
+  .cell.sold::after { content: "SOLD"; position: absolute; top: 4px; right: 4px; background: var(--sold); color: #fff; font-size: .6em; padding: 1px 5px; border-radius: 8px; }
+  .centerline { position: absolute; left: 50%; top: 0; bottom: 0; width: 0; border-left: 1px dashed rgba(138,109,78,.35); pointer-events: none; }
+  /* container-2 defect #2: class toggle, never [hidden] vs display rule */
+  #empty { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: var(--bg); font-size: 1.1em; letter-spacing: .2em; z-index: 5; }
+  #empty.gone { display: none; }
+  footer { border-top: 2px solid var(--ink); padding: .55em .8em; }
+  #look { display: flex; gap: 1em; align-items: baseline; flex-wrap: wrap; font-size: .85em; }
+  #look .piece b { display: block; max-width: 15em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #look .piece.gone b { text-decoration: line-through; color: #866; }
+  #total { margin-left: auto; font-size: .95em; }
+  #actions { display: flex; gap: .5em; margin-top: .45em; flex-wrap: wrap; }
+  #actions button, #actions a { font-size: .8em; letter-spacing: .06em; padding: .45em .9em; border: 1px solid var(--ink); background: var(--ink); color: var(--bg); cursor: pointer; text-decoration: none; }
+  #actions .ghost { background: none; color: var(--ink); }
+  #panel { display: none; position: fixed; inset: auto 0 0 0; background: #fff; border-top: 2px solid var(--ink); padding: 1em; z-index: 9; max-height: 70dvh; overflow-y: auto; }
+  #panel.on { display: block; }
+  #panel h2 { font-size: .95em; margin-bottom: .4em; }
+  #panel .hint { font-size: .78em; color: #555; margin-bottom: .6em; }
+  #panel ul { list-style: none; }
+  #panel li { padding: .35em 0; border-bottom: 1px solid var(--line); display: flex; gap: .6em; align-items: baseline; }
+  #panel li a { color: var(--accent); }
+  #panel .blocked { font-size: .75em; color: var(--sold); }
+  @media (orientation: landscape) and (max-height: 500px) {
+    #look { font-size: .72em; } .cell { flex-basis: clamp(90px, 22vw, 140px); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>JONESIE</h1>
+  <button id="shuffle" type="button">SHUFFLE</button>
+  <button id="stacktoggle" type="button" title="Q8 open — split is default">SPLIT</button>
+  <div class="prov" id="prov"></div>
+</header>
+<div id="banner"></div>
+<div id="stage">
+  <div id="reels"></div>
+  <div id="empty">THE CLOSET IS EMPTY</div>
+</div>
+<footer>
+  <div id="look"></div>
+  <div id="actions">
+    <button id="bundle" type="button">BUNDLE</button>
+    <button id="savelook" class="ghost" type="button">SAVE LOOK</button>
+  </div>
+</footer>
+<div id="panel">
+  <h2 id="paneltitle">Buy this look on Poshmark</h2>
+  <div class="hint" id="panelhint"></div>
+  <ul id="panellist"></ul>
+  <div id="actions" style="margin-top:.8em">
+    <button id="openall" type="button">OPEN ALL</button>
+    <button id="closepanel" class="ghost" type="button">CLOSE</button>
+  </div>
+  <div class="blocked" id="openreport"></div>
+</div>
+<script>
+const SLOTS = ["top", "bottom", "layer"];           // R27: third reel = layer, ratified
+const $ = s => document.querySelector(s);
+const state = { bySlot: {}, center: {}, feed: null, stack: false, events: [] };
+
+function logEvent(type, payload) {                   // R22/PR-6: click_out carries hand_off_type
+  state.events.push({ type, at: Date.now(), ...payload });
+}
+
+async function loadFeed() {
+  let feed = null, src = "data/items.json";
+  try { feed = await (await fetch(src)).json(); } catch (e) {}
+  const params = new URLSearchParams(location.search);
+  if (params.get("fixture") === "1") {
+    try { feed = await (await fetch("data/fixture-items.ASSUMED.json")).json(); } catch (e) {}
+  }
+  if (!feed) return null;
+  if (/fixture/i.test(feed.provenance)) {
+    const b = $("#banner"); b.textContent = "FIXTURE DATA — " + feed.provenance + " — NOT THE CLOSET"; b.classList.add("on");
+  } else if (!feed.items.some(i => i.image_cutout)) {
+    const b = $("#banner"); b.textContent = "REAL LISTINGS, CUTOUTS PENDING — geometry unmeasured (R14)"; b.classList.add("on");
+  }
+  return feed;
+}
+
+function cellFor(item) {
+  const d = document.createElement("div");
+  d.className = "cell" + (item.status === "sold" ? " sold" : "");
+  d.dataset.id = item.poshmark_id;
+  if (item.image_cutout) {
+    const img = new Image(); img.src = item.image_cutout; img.alt = item.name; d.appendChild(img);
+  } else if (item.ph_svg) {
+    d.innerHTML = item.ph_svg;                       // fixture silhouettes only
+  } else {
+    const img = new Image(); img.loading = "lazy"; img.src = item.image_original; img.alt = item.name; d.appendChild(img);
+  }
+  return d;
+}
+
+function centerItem(reelEl, slot) {
+  const mid = reelEl.scrollLeft + reelEl.clientWidth / 2;
+  let best = null, bestDist = Infinity;
+  for (const c of reelEl.querySelectorAll(".cell")) {
+    const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
+    if (d < bestDist) { bestDist = d; best = c; }
+  }
+  if (best) {
+    const it = state.bySlot[slot].find(i => i.poshmark_id === best.dataset.id);
+    if (state.center[slot] !== it) { state.center[slot] = it; logEvent("flick", { slot }); renderLook(); }
+  }
+}
+
+function renderReels() {
+  const reels = $("#reels"); reels.innerHTML = "";
+  for (const slot of SLOTS) {
+    const r = document.createElement("div");
+    r.className = "reel"; r.dataset.slot = slot;
+    for (const it of state.bySlot[slot] || []) r.appendChild(cellFor(it));
+    const line = document.createElement("div"); line.className = "centerline"; r.appendChild(line);
+    let t; r.addEventListener("scroll", () => { clearTimeout(t); t = setTimeout(() => centerItem(r, slot), 80); });
+    reels.appendChild(r);
+  }
+  requestAnimationFrame(() => { for (const r of reels.querySelectorAll(".reel")) centerItem(r, r.dataset.slot); });
+}
+
+function renderLook() {
+  const look = $("#look"); look.innerHTML = "";
+  let total = 0, gone = 0;
+  for (const slot of SLOTS) {
+    const it = state.center[slot]; if (!it) continue;
+    const el = document.createElement("div");
+    el.className = "piece" + (it.status === "sold" ? " gone" : "");
+    el.innerHTML = `<b>${it.name}</b><span>$${it.price} · ${it.size || ""}</span>`;
+    if (it.status === "sold") {
+      gone++;
+      const alt = closestLive(slot, it);
+      el.innerHTML += alt ? `<div style="font-size:.85em">try <a href="#" data-alt="${alt.poshmark_id}" data-slot="${slot}">${alt.name.slice(0, 28)}…</a></div>`
+                          : `<div style="font-size:.85em">nothing close left</div>`;
+    } else total += it.price;
+    look.appendChild(el);
+  }
+  const t = document.createElement("div"); t.id = "total";
+  t.textContent = `$${total}` + (gone ? ` · ${gone} piece${gone > 1 ? "s" : ""} already gone` : "");
+  look.appendChild(t);
+  const live = SLOTS.map(s => state.center[s]).filter(i => i && i.status === "live").length;
+  $("#bundle").textContent = gone ? `BUNDLE THE ${live} STILL HERE` : "BUNDLE";
+  look.querySelectorAll("a[data-alt]").forEach(a => a.addEventListener("click", ev => {
+    ev.preventDefault(); scrollToItem(a.dataset.slot, a.dataset.alt);
+  }));
+  updateHash();
+}
+
+function closestLive(slot, sold) {
+  const cands = (state.bySlot[slot] || []).filter(i => i.status === "live");
+  if (!cands.length) return null;
+  return cands.reduce((b, c) => Math.abs(c.price - sold.price) < Math.abs(b.price - sold.price) ? c : b);
+}
+
+function scrollToItem(slot, id) {
+  const reel = document.querySelector(`.reel[data-slot="${slot}"]`);
+  const cell = reel && reel.querySelector(`.cell[data-id="${id}"]`);
+  if (cell) reel.scrollLeft = cell.offsetLeft + cell.offsetWidth / 2 - reel.clientWidth / 2;
+}
+
+function updateHash() {                              // look = URL hash, no storage
+  const ids = SLOTS.map(s => state.center[s] ? state.center[s].poshmark_id : "").join(".");
+  history.replaceState(null, "", "#" + ids);
+}
+function applyHash() {
+  const ids = location.hash.slice(1).split(".");
+  SLOTS.forEach((s, i) => { if (ids[i]) scrollToItem(s, ids[i]); });
+}
+
+function openPanel() {                               // R6: PANEL, never a redirect (T9/T10 lock)
+  const seller = state.feed.seller || {};
+  const pieces = SLOTS.map(s => state.center[s]).filter(Boolean);
+  const live = pieces.filter(p => p.status === "live");
+  $("#paneltitle").textContent = `Buy this look from @${seller.handle || "the closet"}`;
+  $("#panelhint").textContent = `Open each piece and tap "Add to Bundle" on @${seller.handle} — Poshmark builds one order from a single closet.` +
+    (seller.bundle_discount_enabled ? " Bundle discount is on." : "");
+  const ul = $("#panellist"); ul.innerHTML = "";
+  for (const p of pieces) {
+    const li = document.createElement("li");
+    li.innerHTML = p.status === "live"
+      ? `<a href="${p.listing_url}" target="_blank" rel="noopener">${p.name}</a><span>$${p.price}</span>`
+      : `<span style="text-decoration:line-through">${p.name}</span><span class="blocked">sold — stays in your look</span>`;
+    const a = li.querySelector("a");
+    if (a) a.addEventListener("click", () => logEvent("click_out", { item: p.poshmark_id, hand_off_type: "multi-piece-bundle" }));
+    ul.appendChild(li);
+  }
+  $("#openall").textContent = `OPEN ALL ${live.length}`;
+  $("#panel").classList.add("on");
+  logEvent("look_assembled", { pieces: pieces.length, live: live.length });
+}
+
+function openAll() {
+  const live = SLOTS.map(s => state.center[s]).filter(p => p && p.status === "live");
+  let opened = 0, blocked = 0;
+  for (const p of live) {
+    const w = window.open(p.listing_url, "_blank");
+    if (w) { opened++; logEvent("click_out", { item: p.poshmark_id, hand_off_type: "multi-piece-bundle" }); }
+    else blocked++;
+  }
+  $("#openreport").textContent = blocked
+    ? `Your browser blocked ${blocked} of ${live.length} tabs — open the blocked pieces from the list above.`
+    : `Opened all ${opened}.`;                       // report what the popup blocker ate — never pretend
+}
+
+function shuffle() {
+  for (const slot of SLOTS) {
+    const items = state.bySlot[slot] || []; if (!items.length) continue;
+    const pick = items[Math.floor(Math.random() * items.length)];
+    scrollToItem(slot, pick.poshmark_id);
+  }
+}
+
+async function boot() {
+  const feed = await loadFeed();
+  if (!feed || !feed.items || !feed.items.length) return;   // empty overlay stays
+  state.feed = feed;
+  for (const slot of SLOTS) state.bySlot[slot] = feed.items.filter(i => i.slot === slot);
+  $("#prov").innerHTML = `${feed.provenance}<br>read ${feed.read_on || "?"} · ${feed.count} pieces`;
+  renderReels();
+  $("#empty").classList.add("gone");                 // class toggle — defect #2 lock
+  renderLook();
+  applyHash();
+}
+$("#bundle").addEventListener("click", openPanel);
+$("#closepanel").addEventListener("click", () => $("#panel").classList.remove("on"));
+$("#openall").addEventListener("click", openAll);
+$("#shuffle").addEventListener("click", shuffle);
+$("#savelook").addEventListener("click", () => {
+  navigator.clipboard && navigator.clipboard.writeText(location.href);
+  logEvent("look_saved", {}); $("#savelook").textContent = "LINK COPIED";
+  setTimeout(() => $("#savelook").textContent = "SAVE LOOK", 1500);
+});
+$("#stacktoggle").addEventListener("click", () => {   // Q8 open: toggle exists, split default
+  state.stack = !state.stack;
+  $("#stacktoggle").textContent = state.stack ? "STACK" : "SPLIT";
+  document.body.classList.toggle("stackmode", state.stack);
+});
+boot();
+</script>
+</body>
+</html>
